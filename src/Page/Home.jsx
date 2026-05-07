@@ -15,6 +15,7 @@ const Home = () => {
       <Bestsellers />
       <Scrollatyourownrisk />
       <FromOurKitchentoYourCraving />
+      
     </div>
   );
 };
