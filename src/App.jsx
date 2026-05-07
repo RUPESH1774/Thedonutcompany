@@ -1,11 +1,11 @@
 import React from 'react'
-import Home from './Page/Home'
+import Whatareyouordering from './Componets/Whatareyouordering'
 
 const App = () => {
   return (
-    <div>
-      <Home/>
-    </div>
+   <>
+   <Whatareyouordering/>
+   </>
   )
 }
 
