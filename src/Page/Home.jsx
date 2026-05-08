@@ -10,6 +10,7 @@ import Footer from "../Footer";
 const Home = () => {
   return (
     <div className="flex flex-col items-center w-full    ">
+
       <Whatareyouordering />
       <Whatmakesyouspecial />
       <Yourcravingsarecalling />
