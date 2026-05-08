@@ -5,16 +5,18 @@ import Yourcravingsarecalling from "../Componets/Yourcravingsarecalling";
 import Bestsellers from "../Componets/Bestsellers";
 import Scrollatyourownrisk from "../Componets/Scrollatyourownrisk";
 import FromOurKitchentoYourCraving from "../Componets/FromOurKitchentoYourCraving";
+import Footer from "../Footer";
 
 const Home = () => {
   return (
-    <div className="flex flex-col items-center w-full space-y-5  mx-auto ">
+    <div className="flex flex-col items-center w-full    ">
       <Whatareyouordering />
       <Whatmakesyouspecial />
       <Yourcravingsarecalling />
       <Bestsellers />
       <Scrollatyourownrisk />
       <FromOurKitchentoYourCraving />
+      <Footer/>
     </div>
   );
 };

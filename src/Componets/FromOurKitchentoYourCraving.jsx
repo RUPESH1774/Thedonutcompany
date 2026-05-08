@@ -9,48 +9,66 @@ import Icons from "../assets/Common/icons";
 import center from "../assets/center.png";
 const FromOurKitchentoYourCraving = () => {
   return (
-    <div className="w-full flex justify-between items-center bg-body-color relative">
-      {/* Left Video */}
-      <div className="w-full max-w-3xl">
+    <div className="w-full lg:flex justify-between items-center bg-body-color relative mt-12  gap-10 overflow-hidden pb-5 lg:pb-0">
+      <div className="w-full lg:max-w-3xl ">
         <video className="w-full" src={coco} autoPlay loop muted />
       </div>
 
       {/* Center Badge */}
-      <div className="absolute left-1/2 top-10 -translate-x-1/2 z-20">
-        <div className="relative w-40 h-40 rounded-full bg-[#2b1b12] flex items-center justify-center overflow-hidden">
-          <svg className="absolute inset-0 w-full h-full" viewBox="0 0 200 200">
-            <defs>
-              <path id="topCircle" d="M 30,100 a 70,70 0 1,1 140,0" />
-              <path id="bottomCircle" d="M 170,100 a 70,70 0 1,1 -140,0" />
-            </defs>
+      <div className="absolute left-1/2 top-[35%] lg:top-12 -translate-x-1/2 z-20 xl:block hidden">
+        <div className="relative w-28 h-28 sm:w-32 sm:h-32 lg:w-40 lg:h-40 rounded-full bg-heading-color font-subheading text-[10px] sm:text-xs text-white flex items-center justify-center overflow-hidden">
+          <div
+            className="absolute inset-0 animate-spin"
+            style={{ animationDuration: "10s" }}
+          >
+            <svg
+              className="absolute inset-0 w-full h-full"
+              viewBox="0 0 200 200"
+            >
+              <defs>
+                <path id="topCircle" d="M 30,100 a 70,70 0 1,1 140,0" />
+                <path id="bottomCircle" d="M 170,100 a 70,70 0 1,1 -140,0" />
+              </defs>
 
-            <text fill="white" fontSize="11" fontWeight="500" letterSpacing="1">
-              <textPath href="#topCircle" startOffset="50%" textAnchor="middle">
-               Fresh batches made daily 
-              </textPath>
-            </text>
+              <text fill="white" letterSpacing="1">
+                <textPath
+                  href="#topCircle"
+                  startOffset="50%"
+                  textAnchor="middle"
+                >
+                  Fresh batches made daily
+                </textPath>
+              </text>
 
-            <text className="text-white ">
-              <textPath
-          
-              >
-                 Fresh batches made daily 
-              </textPath>
-            </text>
-          </svg>
+              <text fill="white" letterSpacing="1">
+                <textPath
+                  href="#bottomCircle"
+                  startOffset="50%"
+                  textAnchor="middle"
+                >
+                  Fresh batches made daily
+                </textPath>
+              </text>
+            </svg>
 
-          {/* Dots */}
-          <div className="absolute left-4 w-3 h-3 bg-white rounded-full"></div>
-          <div className="absolute right-4 w-3 h-3 bg-white rounded-full"></div>
+            {/* Dots */}
+            <div className="absolute left-4 top-1/2 -translate-y-1/2 w-3 h-3 bg-white rounded-full"></div>
+
+            <div className="absolute right-4 top-1/2 -translate-y-1/2 w-3 h-3 bg-white rounded-full"></div>
+          </div>
 
           {/* Center Icon */}
           <div className="relative flex items-center justify-center">
-            <img className="h-12" src={center} alt="Center Icon" />
+            <img
+              className="h-8 sm:h-10 lg:h-12"
+              src={center}
+              alt="Center Icon"
+            />
           </div>
         </div>
       </div>
 
-      <div className="me-10 ">
+      <div className="lg:me-10 me-0 w-full lg:w-auto mt-16 lg:mt-0 ">
         <div className="flex justify-center">
           <button className="flex items-center gap-2 border border-button-colors px-4 py-2 rounded-full">
             <span className="font-subheading text-heading-color font-bold text-lg">
@@ -60,41 +78,42 @@ const FromOurKitchentoYourCraving = () => {
             <img className="h-8" src={Heart} alt="Heart" />
           </button>
         </div>
-        <h2 className=" text-center text-6xl font-bold text-heading-color font-heading capitalize py-5">
+
+        <h2 className="text-center text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-heading-color font-heading capitalize py-5 leading-tight">
           From Our Kitchen to <br /> Your Craving
         </h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 py-10">
-          <div className="flex items-center gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 items-center  gap-5 py-10">
+          <div className="flex items-center justify-center gap-3 sm:gap-5">
             <img src={icons3} alt="Icon 1" />
-            <p className="font-medium text-lg font-subheading ">
+            <p className="font-medium text-base sm:text-lg font-subheading">
               Freshly baked every day
             </p>
           </div>
-          <div className="flex items-center gap-5">
+          <div className="flex items-center justify-center gap-3 sm:gap-5">
             <img src={icons} alt="Icon 2 " />
-            <p className="font-medium text-lg font-subheading ">
+            <p className="font-medium text-base sm:text-lg font-subheading">
               Better Quality Ingredients
             </p>
           </div>
-          <div className="flex items-center gap-5">
+          <div className="flex items-center justify-center gap-3 sm:gap-5">
             <img src={icons1} alt="Icon 3" />
-            <p className="font-medium text-lg font-subheading ">
+            <p className="font-medium text-base sm:text-lg font-subheading">
               Soft, rich, and indulgent
             </p>
           </div>
-          <div className="flex items-center gap-5">
+          <div className="flex items-center justify-center gap-3 sm:gap-5">
             <img src={icons2} alt="Icon 4" />
-            <p className="font-medium text-lg font-subheading ">
+            <p className="font-medium text-base sm:text-lg font-subheading">
               Impossible to stop at one
             </p>
           </div>
         </div>
-        <aside className="flex w-full gap-10">
+        <aside className="flex w-full gap-10 justify-center">
           <div className="flex justify-center">
             <div className="border-2 border-button-color rounded-xl p-1">
-              <button className="bg-button-color flex items-center gap-4 rounded-xl px-8 py-4">
-                <span className="font-subheading font-bold text-lg text-white">
-                  Follow Us On Instagram
+              <button className="bg-button-color flex items-center justify-center gap-4 rounded-xl px-5 sm:px-8 py-3 sm:py-4 w-full sm:w-auto">
+                <span className="font-subheading font-bold text-base md:text-lg text-white">
+                  Order from swiggy
                 </span>
 
                 <Icons.Right className="text-white text-2xl font-normal" />
@@ -103,9 +122,9 @@ const FromOurKitchentoYourCraving = () => {
           </div>
           <div className="flex justify-center">
             <div className="border-2 border-button-colors rounded-xl p-1">
-              <button className="bg-button-colors flex items-center gap-4 rounded-xl px-8 py-4">
-                <span className="font-subheading font-bold text-lg text-white">
-                  Follow Us On Instagram
+              <button className="bg-button-colors flex items-center justify-center gap-4 rounded-xl px-5 sm:px-8 py-3 sm:py-4 w-full sm:w-auto">
+                <span className="font-subheading font-bold text-base md:text-lg text-white">
+                  Order from Zomato
                 </span>
 
                 <Icons.Right className="text-white text-2xl font-normal" />

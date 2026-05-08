@@ -1,6 +1,4 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 @font-face {
   font-family: "Fraiche";
   src: url("./assets/Font/fraiche.otf") format("opentype");
@@ -15,4 +13,12 @@
   --color-body-color: #FBF3EB;
   --color-button-color: #00B2DA;
   --color-button-colors: #FF6567;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
