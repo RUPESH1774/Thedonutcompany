@@ -2,7 +2,7 @@ import React from 'react'
 
 const Whatmakesyouspecial = () => {
   return (
-    <div>Whatmakesyouspecial</div>
+    <div className=''>Whatmakesyouspecial</div>
   )
 }
 
