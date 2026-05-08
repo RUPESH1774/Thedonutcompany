@@ -21,19 +21,19 @@ const Header = () => {
 
         {/* DESKTOP MENU */}
         <nav className="hidden lg:flex items-center gap-8 text-[15px] font-medium text-black">
-          <a href="#" className="hover:text-cyan-600 transition">
+          <a href="#home" className="hover:text-cyan-600 transition">
             Home
           </a>
 
-          <a href="#" className="hover:text-cyan-600 transition">
+          <a href="#about" className="hover:text-cyan-600 transition">
             About TDC
           </a>
 
-          <a href="#" className="hover:text-cyan-600 transition">
+          <a href="#menu" className="hover:text-cyan-600 transition">
             Menu
           </a>
 
-          <a href="#" className="hover:text-cyan-600 transition">
+          <a href="#bestseller" className="hover:text-cyan-600 transition">
             Bestsellers
           </a>
 

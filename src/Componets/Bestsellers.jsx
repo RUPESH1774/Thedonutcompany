@@ -42,7 +42,7 @@ const donuts = [
 
 const Bestsellers = () => {
   return (
-    <section className="w-full bg-[#f4ede5] overflow-hidden py-10 lg:py-0">
+    <section className="w-full bg-[#f4ede5] overflow-hidden py-10 lg:py-0" id="bestseller">
       <div className="mx-auto grid grid-cols-1 lg:grid-cols-2 overflow-hidden bg-[#efe7dc] shadow-lg relative">
         
         {/* LEFT SIDE VIDEO */}
