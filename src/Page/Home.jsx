@@ -8,14 +8,13 @@ import FromOurKitchentoYourCraving from "../Componets/FromOurKitchentoYourCravin
 
 const Home = () => {
   return (
-    <div className="flex flex-col items-center w-full max-w-360 mx-auto ">
+    <div className="flex flex-col items-center w-full space-y-5  mx-auto ">
       <Whatareyouordering />
       <Whatmakesyouspecial />
       <Yourcravingsarecalling />
       <Bestsellers />
       <Scrollatyourownrisk />
       <FromOurKitchentoYourCraving />
-      
     </div>
   );
 };
