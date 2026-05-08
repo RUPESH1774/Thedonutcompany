@@ -97,7 +97,7 @@ const CravingsSection = () => {
   const activeItems = tabs.find((tab) => tab.id === activeTab)?.items;
 
   return (
-    <section className="w-full bg-[#f5f2ef] py-20 px-4 md:px-10">
+    <section className="w-full bg-[#f5f2ef] sm:py-20  py-10 px-4 md:px-10">
       <div className="max-w-7xl mx-auto">
         {/* TOP TAG */}
         <div className="inline-flex items-center gap-2 border border-[#FF6565] rounded-full px-5 py-2 mb-6">
@@ -107,7 +107,7 @@ const CravingsSection = () => {
         </div>
 
         {/* HEADING */}
-        <h2 className="text-4xl md:text-6xl font-black text-[#3b2a1f] font-heading leading-tight">
+        <h2 className="text-4xl sm:text-5xl lg:text-[64px] font-black text-[#3b2a1f] font-heading leading-tight">
           Your Cravings Are Calling
         </h2>
 

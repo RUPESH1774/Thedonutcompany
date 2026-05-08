@@ -59,7 +59,7 @@ const Bestsellers = () => {
         </div>
 
         {/* RIGHT SIDE CONTENT */}
-        <div className="relative px-6  py-14 lg:py-20 text-center">
+        <div className="relative px-6  py-10 lg:py-20 text-center">
 
           {/* TOP TAG */}
           <div className="inline-flex items-center gap-2 border border-[#FF6565] rounded-full px-5 py-2 backdrop-blur-sm mb-6">

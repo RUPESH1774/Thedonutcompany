@@ -26,7 +26,7 @@ const Whatareyouordering = () => {
     </div>
 
     {/* Heading */}
-    <h1 className="text-heading-color text-5xl text-center md:text-[64px] leading-tight font-black mb-6 font-heading">
+    <h1 className="text-heading-color text-4xl sm:text-5xl lg:text-[64px] text-center md:text-[64px] leading-tight font-black mb-6 font-heading">
       So... What Are You <br />
       Ordering Today?
     </h1>
