@@ -2,7 +2,7 @@ import React from 'react'
 
 const Header = () => {
   return (
-    <div>Header</div>
+    <div className='fixed w-full h-28'>Header</div>
   )
 }
 
