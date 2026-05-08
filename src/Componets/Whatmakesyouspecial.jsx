@@ -1,10 +1,10 @@
 import React from "react";
-import f1 from "../assets/f1.png";
+import f1 from "../assets/Center.png";
 import bike from "../assets/bike.png";
 import whatspecial from "../assets/whatspecial.mp4";
 import swiggy from "../assets/swiggy.png";
 import zomato from "../assets/zomato.png";
-
+import { FaHeart } from "react-icons/fa";
 const Whatmakesyouspecial = () => {
   return (
     <section className="w-full bg-[#f4ede5] overflow-hidden " id="about">
@@ -13,7 +13,7 @@ const Whatmakesyouspecial = () => {
 
         {/* LEFT SIDE VIDEO */}
       {/* LEFT SIDE VIDEO */}
-<div className="relative w-full h-[500px] lg:h-auto">
+<div className="relative w-full  lg:h-auto">
 
   <video
     autoPlay
@@ -27,16 +27,48 @@ const Whatmakesyouspecial = () => {
 
   {/* ROUND BADGE */}
   <div className="absolute top-8 right-[-72px] z-20 hidden lg:flex items-center justify-center w-32 h-32 xl:w-36 xl:h-36 rounded-full">
-    <img
-      src={f1}
-      alt="badge"
-      className="w-24 xl:w-28 object-contain"
-    />
+    <div className="relative flex items-center justify-center w-36 h-36">
+
+  {/* ROTATING TEXT */}
+  <svg
+    viewBox="0 0 200 200"
+    className="absolute w-full h-full animate-spin-slow bg-[#ef98c1] rounded-full"
+  >
+    <defs>
+      <path
+        id="circlePath"
+        d="
+          M 100,100
+          m -72,0
+          a 72,72 0 1,1 144,0
+          a 72,72 0 1,1 -144,0
+        "
+      />
+    </defs>
+
+    <text
+      fill="white"
+      fontSize="20"
+      fontWeight="600"
+      letterSpacing="2"
+    >
+      <textPath href="#circlePath" startOffset="0%">
+      •  Fresh batches made daily • Fresh batches made daily •
+      </textPath>
+    </text>
+  </svg>
+
+  {/* CENTER ICON */}
+  <div className="w-16 h-16 rounded-full bg-[#F6E4B8] flex items-center justify-center border-2 border-black z-10 text-3xl">
+    <img src={f1} alt="" srcset="" />
+  </div>
+
+</div>
   </div>
 </div>
 
         {/* RIGHT SIDE CONTENT */}
-        <div className="relative px-6 sm:px-10 lg:px-16 xl:px-24 py-10 lg:py-24 text-center">
+        <div className="relative py-10 lg:py-24 text-center pl-6 pr-10 lg:pr-34">
 
           {/* TOP TAG */}
           <div className="inline-flex items-center gap-2 border border-[#FF6565] rounded-full px-5 py-2 backdrop-blur-sm mb-6">
@@ -44,7 +76,9 @@ const Whatmakesyouspecial = () => {
               Made with love just for you
             </span>
 
-            <span className="text-red-500">❤</span>
+          <span className="text-red-500">
+            <FaHeart />
+          </span>
           </div>
 
           {/* HEADING */}
@@ -64,11 +98,11 @@ const Whatmakesyouspecial = () => {
           <div className="mx-auto max-w-96 bg-[#f5e6d9] rounded-2xl px-5 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-center gap-5 shadow-sm">
 
             {/* ICON */}
-            <div className="w-14 h-14 rounded-2xl bg-[#ffe2cc] flex items-center justify-center shrink-0">
+            <div className="w-14 h-14 rounded-2xl   flex items-center justify-center shrink-0">
               <img
                 src={bike}
                 alt="bike"
-                className="w-8 h-8 object-contain"
+                className="w-12 h-12 object-contain"
               />
             </div>
 
