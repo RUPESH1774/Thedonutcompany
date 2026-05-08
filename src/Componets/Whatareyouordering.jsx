@@ -14,7 +14,7 @@ const Whatareyouordering = () => {
     backgroundRepeat: "no-repeat",
   }}
   className="h-screen w-full flex items-center px-6 md:px-32"
->
+id='home'>
   <div className="max-w-xl text-center mt-24">
     
     {/* Tag */}

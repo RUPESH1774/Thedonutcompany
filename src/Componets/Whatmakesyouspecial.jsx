@@ -7,7 +7,7 @@ import zomato from "../assets/zomato.png";
 
 const Whatmakesyouspecial = () => {
   return (
-    <section className="w-full bg-[#f4ede5] overflow-hidden ">
+    <section className="w-full bg-[#f4ede5] overflow-hidden " id="about">
       
       <div className="mx-auto grid grid-cols-1 lg:grid-cols-2 overflow-hidden bg-[#efe7dc] shadow-lg relative">
 
