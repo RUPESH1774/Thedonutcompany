@@ -6,7 +6,7 @@ import icons1 from "../assets/icon2.webp";
 import icons2 from "../assets/icons3.webp";
 import icons3 from "../assets/icons4.webp";
 import Icons from "../assets/Common/icons";
-import center from "../assets/center.webp";
+import center  from "../assets/center.webp";
 const FromOurKitchentoYourCraving = () => {
   return (
     <div className="w-full bg-body-color">
