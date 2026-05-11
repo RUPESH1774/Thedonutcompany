@@ -3,19 +3,19 @@
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
-
+import { FaHeart } from "react-icons/fa";
 import "swiper/css";
 
-import bike from "../assets/bike.png";
+import bike from "../assets/bike.webp";
 import bestseller from "../assets/bestseller.mp4";
-import swiggy from "../assets/swiggy.png";
-import zomato from "../assets/zomato.png";
+import swiggy from "../assets/swiggy.webp";
+import zomato from "../assets/zomato.webp";
 
 /* DONUT IMAGES */
-import d1 from "../assets/1.png";
-import d2 from "../assets/2.png";
-import d3 from "../assets/3.png";
-import d4 from "../assets/4.png";
+import d1 from "../assets/1.webp";
+import d2 from "../assets/2.webp";
+import d3 from "../assets/3.webp";
+import d4 from "../assets/4.webp";
 
 const donuts = [
   {
@@ -67,7 +67,7 @@ const Bestsellers = () => {
             Everyone’s Current Obsession  
             </span>
 
-            <span className="text-red-500">❤</span>
+            <span className="text-red-500"><FaHeart/></span>
           </div>
 
           {/* HEADING */}
@@ -105,7 +105,7 @@ const Bestsellers = () => {
                   <div className="  overflow-hidden  ">
                     
                     {/* IMAGE */}
-                    <div className="h-[200px] overflow-hidden rounded-xl">
+                    <div className="  overflow-hidden rounded-xl">
                       <img
                         src={item.image}
                         alt={item.title}
