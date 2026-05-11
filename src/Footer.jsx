@@ -1,6 +1,6 @@
 import React from "react";
-import logo from "../src/assets/FLogo.webp ";
-import Icons from "../src/assets/Common/Icons ";
+import logos from "../src/assets/FLogo.webp ";
+import Icons from "../src/assets/Common/Icons";
 const Footer = () => {
   return (
     <div className="w-full bg-heading-color">
@@ -8,7 +8,7 @@ const Footer = () => {
       <div className="w-full text-center">
         <aside className="flex flex-col lg:flex-row justify-between  items-center gap-8 lg:gap-10 py-5">
           <div>
-            <img  src={logo} alt="Logo" />
+            <img  src={logos} alt="Logo" />
           </div>
           <div className="flex flex-wrap justify-center gap-4 sm:gap-6 lg:gap-10 font-bold text-lg sm:text-xl lg:text-2xl font-heading text-center">
           <a href="#home">
