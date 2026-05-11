@@ -9,13 +9,14 @@ import Icons from "../assets/Common/icons";
 import center from "../assets/center.png";
 const FromOurKitchentoYourCraving = () => {
   return (
-    <div className="w-full lg:flex justify-between items-center bg-body-color relative mt-12  gap-10 overflow-hidden pb-5 lg:pb-0 max-w-7xl mx-auto px-4 md:px-10" id="fresh">
-      <div className="w-full lg:max-w-3xl xl:max-w-2xl">
+    <div className="w-full lg:flex justify-between items-center bg-body-color relative mt-12  gap-10 overflow-hidden pb-5 lg:pb-0  lg:max-w-6xl mx-auto" id="fresh">
+      <div className="w-full max-w-3xl xl:w-[700px]">
         <video className="w-full" src={coco} autoPlay loop muted />
       </div>
 
       {/* Center Badge */}
-      <div className="absolute left-1/2 top-[35%] lg:top-12 lg:right-2/3  -translate-x-1/2 z-20 xl:block hidden">
+      {/* <div className="absolute left-1/2 top-[35%] lg:top-12 lg:right-2/3  -translate-x-1/2 z-20 xl:block hidden">a */}
+      <div className="absolute left-1/2 top-[35%] lg:top-12  -translate-x-1/2 z-20 xl:block hidden">
         <div className="relative w-28 h-28 sm:w-32 sm:h-32 lg:w-40 lg:h-40 rounded-full bg-heading-color font-subheading text-[10px] sm:text-xs text-white flex items-center justify-center overflow-hidden">
           <div
             className="absolute inset-0 animate-spin"

@@ -34,7 +34,7 @@ const Scrollatyourownrisk = () => {
     scrollB5,
   ];
   return (
-    <div className="w-full mt-28 max-w-7xl mx-auto px-4 md:px-10">
+    <div className="w-full mt-28 px-4 md:px-10 0  xl:max-w-6xl mx-auto">
       <section className="text-center w-full space-y-5">
         <div className="flex justify-center ">
           <button className="flex items-center gap-2 border border-button-colors px-4 sm:px-5 py-2 sm:py-3 rounded-full">
