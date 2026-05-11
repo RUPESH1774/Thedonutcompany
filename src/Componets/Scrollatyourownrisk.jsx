@@ -34,7 +34,7 @@ const Scrollatyourownrisk = () => {
     scrollB5,
   ];
   return (
-    <div className="w-full ">
+    <div className="w-full mt-28 max-w-7xl mx-auto px-4 md:px-10">
       <section className="text-center w-full space-y-5">
         <div className="flex justify-center ">
           <button className="flex items-center gap-2 border border-button-colors px-4 sm:px-5 py-2 sm:py-3 rounded-full">
@@ -64,8 +64,11 @@ const Scrollatyourownrisk = () => {
                     />
 
                     <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center">
-                   <button className="bg-white px-4 sm:px-5 py-2 rounded-full font-semibold text-sm sm:text-base">
-                        View Post
+                      <button className="text-white px-4 sm:px-5 py-2 rounded-full font-semibold text-sm sm:text-base flex items-center gap-5">
+                        <Icons.instagram className="text-white text-xl sm:text-2xl font-normal" />
+                        <span className="font-instagram text-white font-normal text-lg">
+                          View Post
+                        </span>
                       </button>
                     </div>
                   </div>
@@ -78,7 +81,10 @@ const Scrollatyourownrisk = () => {
           <div className="w-full ">
             <Swiper spaceBetween={20} slidesPerView={"auto"} grabCursor={true}>
               {bottomImages.map((item, index) => (
-                <SwiperSlide key={index} className="!w-[200px] sm:!w-[230px] lg:!w-[250px]">
+                <SwiperSlide
+                  key={index}
+                  className="!w-[200px] sm:!w-[230px] lg:!w-[250px]"
+                >
                   <div className="relative  h-[220px] sm:h-[250px] lg:h-[270px]  rounded-2xl overflow-hidden group cursor-pointer">
                     <img
                       src={item}
@@ -87,8 +93,11 @@ const Scrollatyourownrisk = () => {
                     />
 
                     <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center">
-                      <button className="bg-white px-5 py-2 rounded-full font-semibold">
-                        View Post
+                      <button className="text-white px-4 sm:px-5 py-2 rounded-full font-semibold text-sm sm:text-base flex items-center gap-5">
+                        <Icons.instagram className="text-white text-xl sm:text-2xl font-normal" />
+                        <span className="font-instagram text-white font-normal text-lg">
+                          View Post
+                        </span>
                       </button>
                     </div>
                   </div>
@@ -97,14 +106,14 @@ const Scrollatyourownrisk = () => {
             </Swiper>
           </div>
         </div>
-       <div className="flex justify-center py-3 px-2">
+        <div className="flex justify-center py-3 px-2">
           <div className="border-2 border-button-colors rounded-xl p-1">
-          <button className="bg-button-colors flex items-center justify-center gap-3 sm:gap-4 rounded-xl px-4 sm:px-6 py-3 sm:py-4 w-full sm:w-auto">
+            <button className="bg-button-colors flex items-center justify-center gap-3 sm:gap-4 rounded-xl px-4 sm:px-6 py-3 sm:py-4 w-full sm:w-auto">
               <span className="font-subheading font-bold text-sm sm:text-lg text-white">
                 Follow Us On Instagram
               </span>
 
-           <Icons.instagram className="text-white text-xl sm:text-2xl font-normal" />
+              <Icons.instagram className="text-white text-xl sm:text-2xl font-normal" />
             </button>
           </div>
         </div>

@@ -91,7 +91,7 @@ const tabs = [
   },
 ];
 
-const CravingsSection = () => {
+const YourCravingsAreCalling = () => {
   const [activeTab, setActiveTab] = useState("donuts");
 
   const activeItems = tabs.find((tab) => tab.id === activeTab)?.items;
@@ -175,4 +175,4 @@ const CravingsSection = () => {
   );
 };
 
-export default CravingsSection;
+export default YourCravingsAreCalling;

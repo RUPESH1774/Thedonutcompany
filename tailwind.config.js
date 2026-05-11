@@ -9,6 +9,7 @@ export default {
       fontFamily: {
         heading: ["Fraiche", "sans-serif"],
         subheading: ["Quicksand", "sans-serif"],
+        instagram: ["Hanken Grotesk", "sans-serif"],
       },
       colors: {
         "heading-color": "#35261B",
