@@ -3,7 +3,7 @@
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
-
+import { FaHeart } from "react-icons/fa";
 import "swiper/css";
 
 import bike from "../assets/bike.png";
@@ -67,7 +67,7 @@ const Bestsellers = () => {
             Everyone’s Current Obsession  
             </span>
 
-            <span className="text-red-500">❤</span>
+            <span className="text-red-500"><FaHeart/></span>
           </div>
 
           {/* HEADING */}
@@ -105,7 +105,7 @@ const Bestsellers = () => {
                   <div className="  overflow-hidden  ">
                     
                     {/* IMAGE */}
-                    <div className="h-[200px] overflow-hidden rounded-xl">
+                    <div className="  overflow-hidden rounded-xl">
                       <img
                         src={item.image}
                         alt={item.title}
