@@ -14,6 +14,7 @@ import scrollB5 from "../assets/Scroll/scrollB6.png";
 import "../index.css";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
+import { Link } from "react-router-dom";
 const Scrollatyourownrisk = () => {
   const topImages = [
     scrollt,
@@ -35,7 +36,7 @@ const Scrollatyourownrisk = () => {
   ];
   return (
     <div className="w-full mt-28 px-4 md:px-10   2xl:max-w-6xl mx-auto">
-    {/* // <div className="w-full mt-28 px-4 md:px-10"> */}
+      {/* // <div className="w-full mt-28 px-4 md:px-10"> */}
       <section className="text-center w-full space-y-5">
         <div className="flex justify-center ">
           <button className="flex items-center gap-2 border border-button-colors px-4 sm:px-5 py-2 sm:py-3 rounded-full">
@@ -107,17 +108,23 @@ const Scrollatyourownrisk = () => {
             </Swiper>
           </div>
         </div>
-        <div className="flex justify-center py-3 px-2">
-          <div className="border-2 border-button-colors rounded-xl p-1">
-            <button className="bg-button-colors flex items-center justify-center gap-3 sm:gap-4 rounded-xl px-4 sm:px-6 py-3 sm:py-4 w-full sm:w-auto">
-              <span className="font-subheading font-bold text-sm sm:text-lg text-white">
-                Follow Us On Instagram
-              </span>
+        <a
+          href="https://www.instagram.com/the_donut_company/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <div className="flex justify-center py-3 px-2">
+            <div className="border-2 border-button-colors rounded-xl p-1">
+              <button className="bg-button-colors flex items-center justify-center gap-3 sm:gap-4 rounded-xl px-4 sm:px-6 py-3 sm:py-4 w-full sm:w-auto">
+                <span className="font-subheading font-bold text-sm sm:text-lg text-white">
+                  Follow Us On Instagram
+                </span>
 
-              <Icons.instagram className="text-white text-xl sm:text-2xl font-normal" />
-            </button>
+                <Icons.instagram className="text-white text-xl sm:text-2xl font-normal" />
+              </button>
+            </div>
           </div>
-        </div>
+        </a>
       </section>
     </div>
   );
