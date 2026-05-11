@@ -8,9 +8,10 @@ const Header = () => {
   return (
     <header className="fixed top-0 left-0 z-50 w-full">
 
-      <div className="relative mx-auto flex items-center justify-between  bg-[#FFFFFF3D]  px-6 md:px-32 py-3 overflow-hidden">
+      <div className="relative  **:  bg-[#FFFFFF3D]  px-6 md:px-32 py-3 overflow-hidden">
 
-        {/* LEFT - LOGO */}
+       <div className="w-full max-w-7xl    relative mx-auto flex items-center justify-between ">
+         {/* LEFT - LOGO */}
         <div className="relative z-10 flex items-center">
           <img
             src={logo}
@@ -61,6 +62,7 @@ const Header = () => {
             {mobileMenu ? <X size={22} /> : <Menu size={22} />}
           </button>
         </div>
+       </div>
       </div>
 
       {/* MOBILE MENU */}
