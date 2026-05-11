@@ -10,7 +10,7 @@ const Whatmakesyouspecial = () => {
     <section className="w-full bg-[#f4ede5] overflow-hidden  " id="about">
       <div className="mx-auto grid grid-cols-1 lg:grid-cols-2 overflow-hidden bg-[#efe7dc] shadow-lg relative">
         {/* LEFT SIDE VIDEO */}
-      {/* LEFT SIDE VIDEO */}
+     
 <div className="relative w-full  lg:h-auto">
 
   <video

@@ -1,16 +1,16 @@
 import React from "react";
 import coco from "../assets/coco.mp4";
 import Heart from "../assets/heart.gif";
-import icons from "../assets/icons1.png";
-import icons1 from "../assets/icon2.png";
-import icons2 from "../assets/icons3.png";
-import icons3 from "../assets/icons4.png";
+import icons from "../assets/icons1.webp";
+import icons1 from "../assets/icon2.webp";
+import icons2 from "../assets/icons3.webp";
+import icons3 from "../assets/icons4.webp";
 import Icons from "../assets/Common/icons";
-import center from "../assets/center.png";
+import center from "../assets/center.webp";
 const FromOurKitchentoYourCraving = () => {
   return (
-    <div className="w-full lg:flex justify-between items-center bg-body-color relative mt-12  gap-10 overflow-hidden pb-5 lg:pb-0  lg:max-w-6xl mx-auto" id="fresh">
-      <div className="w-full max-w-3xl xl:w-[700px]">
+    <div className="w-full lg:flex justify-between items-center bg-body-color relative mt-12  gap-10 overflow-hidden pb-5 lg:pb-0  2xl:max-w-6xl mx-auto" id="fresh">
+      <div className="w-full max-w-3xl 2xl:w-[700px]">
         <video className="w-full" src={coco} autoPlay loop muted />
       </div>
 
