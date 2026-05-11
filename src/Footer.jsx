@@ -3,9 +3,10 @@ import logo from "../src/assets/FLogo.png";
 import Icons from "../src/assets/Common/icons";
 const Footer = () => {
   return (
-    <div className="w-full bg-heading-color text-white space-y-10 py-7 px-4 sm:px-6 lg:px-10">
+    <div className="w-full bg-heading-color">
+    <div className=" text-white space-y-10 py-7 px-4 sm:px-6 lg:px-10 2xl:max-w-6xl mx-auto">
       <div className="w-full text-center">
-        <aside className="flex flex-col lg:flex-row justify-between items-center gap-8 lg:gap-10 py-5">
+        <aside className="flex flex-col lg:flex-row justify-between  items-center gap-8 lg:gap-10 py-5">
           <div>
             <img  src={logo} alt="Logo" />
           </div>
@@ -18,7 +19,7 @@ const Footer = () => {
           </div>
         </aside>
       </div>
-      <aside className="flex flex-col lg:flex-row justify-evenly items-center lg:items-start gap-10 lg:gap-5 text-center">
+      <aside className="flex flex-col lg:flex-row justify-evenly   items-center lg:items-start gap-10 lg:gap-20 text-center">
         <div className="text-center space-y-2 w-full lg:w-auto">
           <h3 className="font-subheading font-bold text-lg">Opening Hours</h3>
 
@@ -68,6 +69,7 @@ const Footer = () => {
           </p>
         </div>
       </div>
+    </div>
     </div>
   );
 };
