@@ -11,12 +11,22 @@ const Footer = () => {
             <img  src={logo} alt="Logo" />
           </div>
           <div className="flex flex-wrap justify-center gap-4 sm:gap-6 lg:gap-10 font-bold text-lg sm:text-xl lg:text-2xl font-heading text-center">
+          <a href="#home">
             <h4>Home</h4>
+          </a>
+          <a href="#menu">
             <h4>Menu</h4>
+          </a>
+          <a href="#bestseller">
             <h4>Bestseller</h4>
+          </a>
+          <a href="#about">
             <h4>About TDC</h4>
+          </a>
+          <a href="#social">
             <h4>Social Media</h4>
-          </div>
+          </a>
+        </div>
         </aside>
       </div>
       <aside className="flex flex-col lg:flex-row justify-evenly   items-center lg:items-start gap-10 lg:gap-20 text-center">
