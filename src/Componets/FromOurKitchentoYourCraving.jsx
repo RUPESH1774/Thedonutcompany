@@ -15,7 +15,7 @@ const FromOurKitchentoYourCraving = () => {
         id="fresh"
       >
         {/* <div className="w-full flex justify-between 2xl:justify-center  items-center bg-body-color relative mt-12  gap-10 2xl:gap-20 overflow-hidden pb-5 lg:pb-0 " id="fresh"> */}
-        <div className="w-full max-w-3xl   2xl:w-[700px]">
+        <div className="w-full max-w-3xl 2xl:w-[700px]">
           {/* <div className="w-full max-w-3xl 2xl:max-w-4xl"> */}
           <video className="w-full" src={coco} autoPlay loop muted />
         </div>

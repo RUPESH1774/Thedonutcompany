@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import logo from "../src/assets/Logo.webp";
+import logo from "../src/assets/mainLogo.webp";
 import { Menu, X } from "lucide-react";
 
 const Header = () => {

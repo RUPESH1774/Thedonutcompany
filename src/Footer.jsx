@@ -1,5 +1,5 @@
 import React from "react";
-import logo from "../src/assets/FLogo.png";
+import logo from "../src/assets/FLogo.webp";
 import Icons from "../src/assets/Common/icons";
 const Footer = () => {
   return (
