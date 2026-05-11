@@ -11,7 +11,7 @@ import Footer from './Footer'
 
 const App = () => {
   return (
-   <div className='max-w-7xl mx-auto'>
+   <div className=''>
    <Header />
       <Whatareyouordering />
       <Whatmakesyouspecial />

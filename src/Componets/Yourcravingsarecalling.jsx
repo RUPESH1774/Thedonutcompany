@@ -1,16 +1,17 @@
 import React, { useState } from "react";
-import donut1 from "../assets/1.png";
-import donut2 from "../assets/2.png";
-import donut3 from "../assets/3.png";
-import donut4 from "../assets/4.png";
-import donut5 from "../assets/5.png";
-import donut6 from "../assets/6.png";
-import donut7 from "../assets/7.png";
-import donut8 from "../assets/8.png";
-import donut9 from "../assets/9.png";
-import donut from "../assets/Donuts.png";
-import cookies from "../assets/Cookies.png";
-import bombolini from "../assets/Bombolini.png";
+import donut1 from "../assets/1.webp";
+import donut2 from "../assets/2.webp";
+import donut3 from "../assets/3.webp";
+import donut4 from "../assets/4.webp";
+import donut5 from "../assets/5.webp";
+import donut6 from "../assets/6.webp";
+import donut7 from "../assets/7.webp";
+import donut8 from "../assets/8.webp";
+import donut9 from "../assets/9.webp";
+import donut from "../assets/Donuts.webp";
+import cookies from "../assets/Cookies.webp";
+import bombolini from "../assets/Bombolini.webp";
+import { FaHeart } from "react-icons/fa";
 const tabs = [
   {
     id: "donuts",
@@ -103,7 +104,9 @@ const YourCravingsAreCalling = () => {
         <div className="inline-flex items-center gap-2 border border-[#FF6565] rounded-full px-5 py-2 mb-6">
           <span className="text-sm font-bold text-heading-color font-subheading">Our Menu</span>
 
-          <span className="text-red-500">❤️</span>
+          <span className="text-red-500">
+  <FaHeart />
+</span>
         </div>
 
         {/* HEADING */}
@@ -112,18 +115,18 @@ const YourCravingsAreCalling = () => {
         </h2>
 
         {/* SUBTEXT */}
-        <p className="text-heading-color text-lg font-medium md:text-lg font-subheading leading-8 mb-8  ">
+        <p className="text-heading-color text-lg font-medium md:text-lg font-subheading leading-8 ">
           Explore our range of handcrafted treats made with better ingredients
           and lots of love.
         </p>
 
         {/* TABS */}
-        <div className="mt-10 border border-[#35261B] rounded-2xl overflow-hidden flex flex-wrap">
+        <div className="mt-4 border border-[#35261B] rounded-2xl overflow-hidden flex flex-wrap">
           {tabs.map((tab) => (
             <button
               key={tab.id}
               onClick={() => setActiveTab(tab.id)}
-              className={`flex-1 min-w-[180px] py-4 px-5 flex items-center justify-center gap-3 text-lg font-semibold transition-all duration-300 ${
+              className={`flex-1 min-w-[180px] py-4 px-5 font-heading flex items-center justify-center gap-3 text-lg font-semibold transition-all duration-300 ${
                 activeTab === tab.id
                   ? "bg-[#FAABAF7A] text-[#2b1d16]"
                   : "bg-transparent text-[#2b1d16] hover:bg-[#f3e2e3]"
@@ -148,7 +151,7 @@ const YourCravingsAreCalling = () => {
                 <img
                   src={item.image}
                   alt={item.name}
-                  className="w-full h-[320px] object-cover transition-transform duration-500 group-hover:scale-110"
+                  className="w-full   object-cover transition-transform duration-500 group-hover:scale-110"
                 />
               </div>
 
