@@ -3,7 +3,7 @@
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
-import { FaHeart } from "react-icons/fa";
+import heart from "../assets/heart.gif";
 import "swiper/css";
 
 import bike from "../assets/bike.webp";
@@ -16,6 +16,7 @@ import d1 from "../assets/1.webp";
 import d2 from "../assets/2.webp";
 import d3 from "../assets/3.webp";
 import d4 from "../assets/4.webp";
+import Icons from "../assets/Common/icons";
 
 const donuts = [
   {
@@ -42,9 +43,12 @@ const donuts = [
 
 const Bestsellers = () => {
   return (
-    <section className="w-full bg-[#f4ede5] overflow-hidden py-10 lg:py-0" id="bestseller">
-      <div className="mx-auto grid grid-cols-1 lg:grid-cols-2 overflow-hidden bg-[#efe7dc] shadow-lg relative">
-        
+    <div >
+    <section
+      className="w-full bg-body-color overflow-hidden py-10 lg:py-0"
+      id="bestseller"
+    >
+      <div className="mx-auto grid grid-cols-1 lg:grid-cols-2 overflow-hidden bg-body-color shadow-lg relative w-full 2xl:max-w-6xl ">
         {/* LEFT SIDE VIDEO */}
         <div className="relative w-full h-[500px] lg:h-auto">
           <video
@@ -60,24 +64,24 @@ const Bestsellers = () => {
 
         {/* RIGHT SIDE CONTENT */}
         <div className="relative px-6  py-10 lg:py-20 text-center">
-
           {/* TOP TAG */}
-          <div className="inline-flex items-center gap-2 border border-[#FF6565] rounded-full px-5 py-2 backdrop-blur-sm mb-6">
+          <div className="inline-flex items-center gap-2 border border-button-colors rounded-full px-5 py-2 backdrop-blur-sm mb-6">
             <span className="text-sm font-bold text-heading-color font-subheading">
-            Everyone’s Current Obsession  
+              Everyone’s Current Obsession
             </span>
 
-            <span className="text-red-500"><FaHeart/></span>
+            <img src={heart} alt="Heart" className="w-6 h-6" />
           </div>
 
           {/* HEADING */}
-          <h1 className="text-[#3d2a1f] text-4xl sm:text-5xl lg:text-[64px] leading-tight font-heading font-black mb-6">
-           Bestsellers  
+          <h1 className="text-heading-color text-4xl sm:text-5xl lg:text-[64px] leading-tight font-heading font-black mb-6">
+            Bestsellers
           </h1>
 
           {/* DESCRIPTION */}
           <p className="text-heading-color text-lg font-medium md:text-lg font-subheading leading-8 mb-10">
-          Our most-loved treats, chosen again and again rich in flavour and unforgettable in every bite.
+            Our most-loved treats, chosen again and again rich in flavour and
+            unforgettable in every bite.
           </p>
 
           {/* DONUT SLIDER */}
@@ -103,7 +107,6 @@ const Bestsellers = () => {
               {donuts.map((item, index) => (
                 <SwiperSlide key={index}>
                   <div className="  overflow-hidden  ">
-                    
                     {/* IMAGE */}
                     <div className="  overflow-hidden rounded-xl">
                       <img
@@ -119,7 +122,7 @@ const Bestsellers = () => {
                         {item.title}
                       </h3>
 
-                      <p className="text-heading-color text-sm font-medium  font-subheading   ">
+                      <p className="text-heading-color text-sm font-medium  font-HankRnd   ">
                         {item.desc}
                       </p>
                     </div>
@@ -129,47 +132,50 @@ const Bestsellers = () => {
             </Swiper>
           </div>
 
-           
+          <aside className="flex w-full gap-5 justify-start ">
+            <div className="flex justify-center">
+              <div className="border-2 border-button-color rounded-xl p-1">
+                <a
+                  href="https://www.swiggy.com/menu/880660?source=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <button className="bg-button-color flex items-center justify-center gap-4 rounded-xl px-5 sm:px-8 py-3 sm:py-4 w-full sm:w-auto transition-all duration-300 cursor-pointer">
+                    <div className="hover:scale-105 flex gap-5 items-center">
+                      <span className="font-subheading font-bold text-base md:text-lg text-white capitalize">
+                        Order from swiggy
+                      </span>
 
-          <div className="flex gap-4">
-            {/* BUTTON */}
-          <div className="flex justify-center">
+                      <Icons.Right className="text-white text-sm font-normal" />
+                    </div>
+                  </button>
+                </a>
+              </div>
+            </div>
+            <div className="flex justify-center">
+              <div className="border-2 border-button-colors rounded-xl p-1">
+                <a
+                  href="https://zomato.onelink.me/xqzv/fyquq7vm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <button className="bg-button-colors flex items-center justify-center gap-4 rounded-xl px-5 sm:px-8 py-3 sm:py-4 w-full sm:w-auto cursor-pointer">
+                    <div className="hover:scale-105 flex gap-5 items-center">
+                      <span className="font-subheading font-bold text-base md:text-lg text-white hover:scale-105">
+                        Order from Zomato
+                      </span>
 
-  <div className="flex items-center border border-[#00B2DA] p-1 rounded-xl">
-
-    <a
-      href="https://zomato.onelink.me/xqzv/fyquq7vm"
-      target="_blank"
-      rel="noopener noreferrer"
-      className="flex items-center gap-2 rounded-xl border border-cyan-300 bg-cyan-500 px-5 md:px-6 py-3 text-sm font-medium text-white shadow-md transition hover:opacity-90 cursor-pointer"
-    >
-      Order from Swiggy
-      <span className="text-lg">→</span>
-    </a>
-
-  </div>
-</div>
-        <div className="flex justify-center">
-  
-  <div className="flex items-center border border-[#FF6567] p-1 rounded-xl">
-
-    <a
-      href="https://www.swiggy.com/menu/880660?source=sharing"
-      target="_blank"
-      rel="noopener noreferrer"
-      className="flex items-center gap-2 rounded-xl border border-[#FF6567] bg-[#FF6567] px-5 md:px-6 py-3 text-sm font-medium text-white shadow-md transition hover:opacity-90 cursor-pointer"
-    >
-      Order from Zomato
-      <span className="text-lg">→</span>
-    </a>
-
-  </div>
-</div>
-          </div>
-
+                    <Icons.Right className="text-white text-sm font-normal hover:scale-105" />
+                  </div>
+                </button>
+                </a>
+              </div>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
+    </div>
   );
 };
 

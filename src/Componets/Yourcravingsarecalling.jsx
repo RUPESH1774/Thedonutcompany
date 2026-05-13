@@ -11,7 +11,7 @@ import donut9 from "../assets/9.webp";
 import donut from "../assets/Donuts.webp";
 import cookies from "../assets/Cookies.webp";
 import bombolini from "../assets/Bombolini.webp";
-import { FaHeart } from "react-icons/fa";
+import heart from "../assets/heart.gif";
 const tabs = [
   {
     id: "donuts",
@@ -98,15 +98,20 @@ const YourCravingsAreCalling = () => {
   const activeItems = tabs.find((tab) => tab.id === activeTab)?.items;
 
   return (
-    <section className="w-full bg-[#f5f2ef] sm:py-20  py-10 px-4 md:px-10" id="menu">
-      <div className="max-w-7xl mx-auto">
+    <section
+      className="w-full bg-[#f5f2ef] sm:py-20  py-10 px-4 md:px-10 capitalize"
+      id="menu"
+    >
+      <div className="max-w-6xl mx-auto">
         {/* TOP TAG */}
-        <div className="inline-flex items-center gap-2 border border-[#FF6565] rounded-full px-5 py-2 mb-6">
-          <span className="text-sm font-bold text-heading-color font-subheading">Our Menu</span>
+        <div className="inline-flex items-center gap-2 border border-button-colors rounded-full px-5 py-2 mb-6">
+          <span className="text-sm font-bold text-heading-color font-subheading">
+            Our Menu
+          </span>
 
-          <span className="text-red-500">
-  <FaHeart />
-</span>
+          <span className="">
+            <img src={heart} alt="Heart" className="w-6 h-6" />
+          </span>
         </div>
 
         {/* HEADING */}
@@ -115,18 +120,18 @@ const YourCravingsAreCalling = () => {
         </h2>
 
         {/* SUBTEXT */}
-        <p className="text-heading-color text-lg font-medium md:text-lg font-subheading leading-8 ">
+        <p className="text-heading-color text-lg font-medium md:text-lg font-HankRnd leading-8 ">
           Explore our range of handcrafted treats made with better ingredients
           and lots of love.
         </p>
 
         {/* TABS */}
-        <div className="mt-4 border border-[#35261B] rounded-2xl overflow-hidden flex flex-wrap">
+        <div className="mt-4 border border-[#35261B] rounded-2xl overflow-hidden flex flex-wrap ">
           {tabs.map((tab) => (
             <button
               key={tab.id}
               onClick={() => setActiveTab(tab.id)}
-              className={`flex-1 min-w-[180px] py-4 px-5 font-heading flex items-center justify-center gap-3 text-lg font-semibold transition-all duration-300 ${
+              className={`flex-1 min-w-[180px] py-4 px-5 font-heading flex items-center justify-center gap-3 text-2xl font-semibold transition-all duration-300 ${
                 activeTab === tab.id
                   ? "bg-[#FAABAF7A] text-[#2b1d16]"
                   : "bg-transparent text-[#2b1d16] hover:bg-[#f3e2e3]"
@@ -147,7 +152,7 @@ const YourCravingsAreCalling = () => {
           {activeItems?.map((item, index) => (
             <div key={index} className="group">
               {/* IMAGE */}
-              <div className="overflow-hidden rounded-xl bg-[#f7dfe0] relative">
+              <div className="overflow-hidden rounded-xl bg-bg-color relative">
                 <img
                   src={item.image}
                   alt={item.name}
@@ -161,7 +166,7 @@ const YourCravingsAreCalling = () => {
                   {item.name}
                 </h3>
 
-                <p className="  mt-2 text-sm leading-6 text-heading-color font-subheading font-medium ">
+                <p className="  mt-2 text-sm leading-6 text-heading-color font-HankRnd font-medium ">
                   {item.desc}
                 </p>
 

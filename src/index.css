@@ -5,15 +5,24 @@
   font-weight: normal;
   font-style: normal;
 }
+@font-face {
+  font-family: "HankRnd";
+  src: url("./assets/Fonts/HankRnd-Regular.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
 @theme {
   --font-heading: "Fraiche", sans-serif;
   --font-subheading: "Quicksand", sans-serif;
   --font-instagram: "Hanken Grotesk", sans-serif;
+  --font-HankRnd: "HankRnd", sans-serif;
 
   --color-heading-color: #35261B;
   --color-body-color: #FBF3EB;
   --color-button-color: #00B2DA;
   --color-button-colors: #FF6567;
+  --color-bg-color:#FAEBDF;
+  --color-center-color:#EF98C1;
 }
 .no-scrollbar::-webkit-scrollbar {
   display: none;

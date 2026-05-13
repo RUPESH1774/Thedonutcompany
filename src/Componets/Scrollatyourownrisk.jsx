@@ -35,7 +35,7 @@ const Scrollatyourownrisk = () => {
     scrollB5,
   ];
   return (
-    <div className="w-full mt-28 px-4 md:px-10   2xl:max-w-6xl mx-auto">
+    <div className="w-full mt-28 px-4 md:px-10   2xl:max-w-6xl mx-auto" id="social">
       {/* // <div className="w-full mt-28 px-4 md:px-10"> */}
       <section className="text-center w-full space-y-5">
         <div className="flex justify-center ">
@@ -46,7 +46,7 @@ const Scrollatyourownrisk = () => {
             <img className="h-6 sm:h-8" src={Heart} alt="Heart" />
           </button>
         </div>
-        <div className="w-full space-y-5 sm:space-y-7">
+        <div className="w-full space-y-5 sm:space-y-4">
           <h2 className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-center text-heading-color py-3 capitalize leading-tight">
             Scroll at your own risk
           </h2>
@@ -66,9 +66,9 @@ const Scrollatyourownrisk = () => {
                     />
 
                     <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center">
-                      <button className="text-white px-4 sm:px-5 py-2 rounded-full font-semibold text-sm sm:text-base flex items-center gap-5">
+                      <button className="text-white px-4 sm:px-5 py-2 rounded-full font-semibold text-sm sm:text-base flex items-center gap-3">
                         <Icons.instagram className="text-white text-xl sm:text-2xl font-normal" />
-                        <span className="font-instagram text-white font-normal text-lg">
+                        <span className="font-HankRnd text-white font-normal text-lg cursor-pointer">
                           View Post
                         </span>
                       </button>
@@ -97,7 +97,7 @@ const Scrollatyourownrisk = () => {
                     <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center">
                       <button className="text-white px-4 sm:px-5 py-2 rounded-full font-semibold text-sm sm:text-base flex items-center gap-5">
                         <Icons.instagram className="text-white text-xl sm:text-2xl font-normal" />
-                        <span className="font-instagram text-white font-normal text-lg">
+                        <span className=" text-white font-normal text-lg font-HankRnd cursor-pointer">
                           View Post
                         </span>
                       </button>
@@ -113,7 +113,7 @@ const Scrollatyourownrisk = () => {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <div className="flex justify-center py-3 px-2">
+          <div className="flex justify-center py-3 px-2 cursor-pointer">
             <div className="border-2 border-button-colors rounded-xl p-1">
               <button className="bg-button-colors flex items-center justify-center gap-3 sm:gap-4 rounded-xl px-4 sm:px-6 py-3 sm:py-4 w-full sm:w-auto">
                 <span className="font-subheading font-bold text-sm sm:text-lg text-white">

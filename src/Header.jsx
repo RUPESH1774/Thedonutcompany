@@ -38,7 +38,7 @@ const Header = () => {
             Bestsellers
           </a>
 
-          <a href="#" className="hover:text-cyan-600 transition">
+          <a href="#social" className="hover:text-cyan-600 transition">
             Social Media
           </a>
         </nav>
@@ -47,7 +47,7 @@ const Header = () => {
         <div className="relative z-10 flex items-center gap-3">
 
           {/* DESKTOP BUTTON */}
-          <div className="hidden sm:flex items-center border border-[#00B2DA] p-1 rounded-xl">
+          <div className="hidden sm:flex items-center border border-e-button-color p-1 rounded-xl">
             <button className="flex items-center gap-2 rounded-xl border border-cyan-300 bg-cyan-500 px-4 lg:px-6 py-2 lg:py-3 text-xs sm:text-sm font-medium text-white shadow-md transition hover:bg-cyan-600">
               Explore Menu
               <span className="text-lg">→</span>
