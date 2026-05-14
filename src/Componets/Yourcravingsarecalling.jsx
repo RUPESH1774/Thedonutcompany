@@ -99,7 +99,7 @@ const YourCravingsAreCalling = () => {
 
   return (
     <section
-      className="w-full bg-[#f5f2ef] sm:py-20  py-10 px-4 md:px-10 capitalize"
+      className="w-full bg-white sm:py-20  py-10 px-4 md:px-10 capitalize"
       id="menu"
     >
       <div className="max-w-6xl mx-auto">

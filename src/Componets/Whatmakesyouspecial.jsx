@@ -9,7 +9,7 @@ import Icons from "../assets/Common/icons";
 const Whatmakesyouspecial = () => {
   return (
     <section className="w-full bg-body-color overflow-hidden  " id="about">
-      <div className="mx-auto grid grid-cols-1 lg:grid-cols-2 overflow-hidden bg- shadow-lg relative 2xl:max-w-6xl">
+      <div className="mx-auto grid grid-cols-1 lg:grid-cols-2 overflow-hidden relative 2xl:max-w-6xl">
         {/* LEFT SIDE VIDEO */}
 
         <div className="relative w-full  lg:h-auto">

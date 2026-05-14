@@ -48,7 +48,7 @@ const Bestsellers = () => {
       className="w-full bg-body-color overflow-hidden py-10 lg:py-0"
       id="bestseller"
     >
-      <div className="mx-auto grid grid-cols-1 lg:grid-cols-2 overflow-hidden bg-body-color shadow-lg relative w-full 2xl:max-w-6xl ">
+      <div className="mx-auto grid grid-cols-1 lg:grid-cols-2 overflow-hidden bg-body-color  relative w-full 2xl:max-w-6xl ">
         {/* LEFT SIDE VIDEO */}
         <div className="relative w-full h-[500px] lg:h-auto">
           <video

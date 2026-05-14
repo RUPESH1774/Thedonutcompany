@@ -9,7 +9,7 @@ import Icons from "../assets/Common/icons";
 import center from "../assets/center.webp";
 const FromOurKitchentoYourCraving = () => {
   return (
-    <div className="w-full min-h-screen bg-body-color">
+    <div className="w-full  bg-body-color ">
       <div
         className=" lg:flex justify-start items-center relative mt-12  gap-10 overflow-hidden pb-5 lg:pb-0  2xl:max-w-6xl mx-auto"
         id="fresh"
