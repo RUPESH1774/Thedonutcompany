@@ -1,16 +1,44 @@
-# React + Vite
+# 🍩 The Donut Company – Bakery Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and attractive website for **The Donut Company**, designed to showcase delicious donuts, bakery products, and the brand's online presence. The website provides visitors with an engaging browsing experience through an appealing design and easy navigation.
 
-Currently, two official plugins are available:
+🌐 **Live Website:** https://www.thedonutcompany.in/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- **Modern UI Design:** Attractive and visually appealing website layout.
+- **Brand Showcase:** Display the bakery brand and its identity.
+- **Product Presentation:** Showcase donuts and bakery offerings.
+- **Responsive Design:** Designed to provide a smooth experience across different screen sizes.
+- **Easy Navigation:** Simple and user-friendly browsing experience.
+- **Product-focused Layout:** Highlight bakery products with engaging visuals.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies Used
 
-## Expanding the ESLint configuration
+- Add the actual technologies used in this project (HTML, CSS, JavaScript, React.js, Tailwind CSS, etc.).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📸 Project Preview
+
+🌐 **Live Demo:** [The Donut Company](https://www.thedonutcompany.in/)
+
+## 📖 How to Explore
+
+1. Visit the live website.
+2. Explore the homepage and brand presentation.
+3. Browse the available donut and bakery offerings.
+4. Navigate through the website to explore its sections.
+
+## 👨‍💻 Developer
+
+**Rupesh Sharma**
+
+Full Stack Developer | Web Developer
+
+- GitHub: [@rupesh1774](https://github.com/rupesh1774)
+- Website: [The Donut Company](https://www.thedonutcompany.in/)
+
+---
+
+⭐ If you like this project, don't forget to give the repository a star!
+
+**Designed & Developed with ❤️ by Rupesh Sharma**
